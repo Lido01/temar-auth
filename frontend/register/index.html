@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="registrationForm" class="reg-card">
+            <h1>Registration Form</h1>
+            
+            <div class="form-grid">
+                <div class="input-group">
+                    <label>First Name</label>
+                    <input type="text" id="firstName" name="firstName">
+                </div>
+                <div class="input-group">
+                    <label>Last Name</label>
+                    <input type="text" id="lastName" name="lastName">
+                </div>
+                <div class="input-group">
+                    <label>Department</label>
+                    <select id="department" name="department">
+                        <option value="cs">Computer Science</option>
+                        <option value="se">Software Engineering</option>
+                        <option value="it">Information Technology</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-grid bottom-row">
+                <div class="selection-group">
+                    <label>Gender</label>
+                    <div class="options">
+                        <label><input type="radio" name="gender" value="male"> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                        <label><input type="radio" name="gender" value="other"> Other</label>
+                    </div>
+                </div>
+
+                <div class="selection-group">
+                    <label>Hobbies</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+                        <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+                        <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+                        <label><input type="checkbox" name="hobbies" value="travel"> Travel</label>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Others</label>
+                    <textarea id="others" name="others" rows="4"></textarea>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn-register">Register</button>
+                <button type="button" class="btn-clear" id="clearBtn">Clear</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
